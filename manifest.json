@@ -1,0 +1,16 @@
+{
+  "name": "Prudential Sales Dashboard",
+  "short_name": "Sales Dashboard",
+  "description": "Daily Sales Tracking Dashboard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3498DB",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
